@@ -20,4 +20,3 @@ Proyecto académico para **Sistemas de Gestión Empresarial (SGE)** — Grado Su
   - [Atención al cliente](docs/departamentos/atencion-cliente/procesos.md)
 - [ERP (Odoo)](docs/erp/hecho-y-pendiente.md)
 - [Novedades](docs/novedades/changelog.md)
-- [Implantación](docs/implantación/ejercicios.md)
